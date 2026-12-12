@@ -7,7 +7,7 @@ Every number on the page comes from `lib.js`, the file the test suite runs.
 Built by **Amer Karim**.
 
 - Live page: https://amerkarimhm.github.io/Amer-Karim-Polynomial-Tools/
-- Source: https://github.com/amerkarim114-hab/Amer-Karim-Polynomial-Tools
+- Source: https://github.com/amerkarimhm/Amer-Karim-Polynomial-Tools
 
 ## Worked examples the tests assert
 
