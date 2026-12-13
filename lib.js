@@ -7,11 +7,11 @@
   // "1 -6 11 -6" or "1, -6, 11, -6" -> [1,-6,11,-6] (highest power first)
   function parse(str) {
     var parts = String(str).replace(/−/g, '-').split(/[\s,;]+/).filter(function (p) { return p !== ''; });
-    if (parts.length < 1) return { ok: false, reason: 'Enter the coefficients, highest power first.' };
+    if (parts.length < 1) return { ok: false, reason: 'أدخل المعاملات، أعلى قوة أولًا.' };
     var out = [];
     for (var i = 0; i < parts.length; i++) {
       var v = Number(parts[i]);
-      if (!fin(v)) return { ok: false, reason: '"' + parts[i] + '" is not a number.' };
+      if (!fin(v)) return { ok: false, reason: '«' + parts[i] + '» ليست عددًا.' };
       out.push(v);
     }
     while (out.length > 1 && out[0] === 0) out.shift();
@@ -69,8 +69,8 @@
   }
   // rational root theorem for integer coefficients
   function rationalRoots(c) {
-    for (var i = 0; i < c.length; i++) if (Math.floor(c[i]) !== c[i]) return { ok: false, reason: 'The rational root test needs whole-number coefficients.' };
-    if (c.length < 2) return { ok: false, reason: 'A constant has no roots to find.' };
+    for (var i = 0; i < c.length; i++) if (Math.floor(c[i]) !== c[i]) return { ok: false, reason: 'اختبار الجذور النسبية يحتاج معاملات صحيحة.' };
+    if (c.length < 2) return { ok: false, reason: 'الثابت لا جذور له.' };
     var work = c.slice(), zeroRoots = 0;
     while (work.length > 1 && work[work.length - 1] === 0) { work.pop(); zeroRoots++; }
     var roots = [], rest = work.slice();
